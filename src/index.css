@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: #1a1a1a;
+  background-color: #fcfcfc;
+}
+
+/* Custom magnifying lens styling */
+.zoom-lens {
+  position: absolute;
+  border: 2px solid #185fa5;
+  border-radius: 50%;
+  cursor: crosshair;
+  background-repeat: no-repeat;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+  pointer-events: none;
+  width: 140px;
+  height: 140px;
+}
+
+/* Custom scroll behaviour */
+html {
+  scroll-behavior: smooth;
+}
+

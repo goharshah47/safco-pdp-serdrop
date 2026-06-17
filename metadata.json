@@ -1,0 +1,6 @@
+{
+  "name": "Safco CaviWipes PDP",
+  "description": "Production-ready B2B dental supply product detail page (PDP) for Safco Dental Supply's CaviWipes product, featuring Conversion Rate Optimization (CRO) improvements like a sticky cart bar, trust signals, variants table, review systems, and cross-sell recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
